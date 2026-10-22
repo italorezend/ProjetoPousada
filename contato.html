@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Pousada Familiar</title>
+    <!-- Bootstrap para o formulário -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light"> <img src="assets/img/fundo.webp" alt="Fundo Minimalista" class="img-fluid w-100"
+        style="position: fixed; top: 0; left: 0; z-index: -1; opacity: 0.2;"> <!-- Fundo de praia com opacidade -->
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="card-title text-center mb-4" style="color: var(--cor-secundaria);">Fale Conosco</h2>
+                        <p class="text-center text-muted mb-4">Preencha os dados abaixo e retornaremos rapidamente!</p>
+
+                        <!-- Formulário -->
+                        <form id="formContato">
+
+                            <!-- Nome -->
+                            <div class="mb-3">
+                                <label for="nome" class="form-label">Seu Nome</label>
+                                <input type="text" class="form-control" id="nome" placeholder="Ex: João da Silva"
+                                    required>
+                            </div>
+
+                            <!-- Telefone -->
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label">Telefone (WhatsApp)</label>
+                                <input type="tel" class="form-control" id="telefone" placeholder="(XX) 9XXXX-XXXX"
+                                    required>
+                            </div>
+
+                            <!-- Assunto -->
+                            <div class="mb-3">
+                                <label for="assunto" class="form-label">Assunto</label>
+                                <select class="form-select" id="assunto" required>
+                                    <option value="" selected disabled>Selecione um assunto...</option>
+                                    <option value="Valores">Valores</option>
+                                    <option value="Dúvida sobre as acomodações">Dúvida sobre as Acomodações</option>
+                                    <option value="Localização/Como Chegar">Localização/ Como Chegar</option>
+                                    <option value="Outros">Outros</option>
+                                </select>
+                            </div>
+
+                            <!-- Pergunta/Mensagem -->
+                            <div class="mb-4">
+                                <label for="pergunta" class="form-label">Sua Pergunta</label>
+                                <textarea class="form-control" id="pergunta" rows="4"
+                                    placeholder="Escreva sua dúvida aqui..." required></textarea>
+                            </div>
+
+                            <!-- Botões -->
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">Enviar pelo WhatsApp</button>
+                                <a href="index.html" class="btn btn-outline-secondary">Voltar para o site</a>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Nosso JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
