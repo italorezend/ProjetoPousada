@@ -31,54 +31,54 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 5%;
+    padding: 0.3rem 5%;
     
-    /* MÁGICA AQUI: Fundo verde mato com 85% de opacidade e desfoque do fundo */
-    background-color: rgba(27, 67, 50, 0.85);
-    backdrop-filter: blur(8px); /* Efeito vidro da Apple */
-    
+    /* MÁGICA AQUI: Fundo verde mato transparente com desfoque (Glassmorphism) */
+    /* Se quiser o fundo 100% transparente sem o verde, troque a linha abaixo por: background-color: transparent; */
+    background-color: rgba(0, 119, 71, 0.523);
+    backdrop-filter: blur(8px); 
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    position: sticky;
+    
+    /* POSICIONAMENTO PARA SOBREPOSIÇÃO */
+    position: absolute;
     top: 0;
+    left: 0;        /* Faltava isso */
+    width: 100%;    /* Faltava isso para ocupar a tela toda */
     z-index: 1000;
-}
-
-/* Deixamos a fonte branca e amarela para dar contraste com o fundo verde */
-#cabecalho .logo, #cabecalho nav a {
-    color: white; 
 }
 
 #cabecalho .logo {
     font-size: 1.5rem;
     font-weight: bold;
-    color: var(--cor-primaria);
+    color: #ffffff; /* Forçado para branco */
 }
 
 #cabecalho nav ul {
     list-style: none;
     display: flex;
-    gap: 2rem; /* Espaçamento entre os itens do menu */
+    gap: 2rem;
     margin: 0;
     padding: 0;
 }
 
 #cabecalho nav a {
     text-decoration: none;
-    color: var(--cor-texto);
-    font-weight: 500;
+    color: #ffffff; /* Forçado para branco para destacar na foto/fundo */
+    font-weight: 1000;
     transition: color 0.3s;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); /* Sombra sutil para não sumir nas partes claras da foto do coqueiro */
 }
 
 #cabecalho nav a:hover {
-    color: var(--cor-destaque); /* Fica dourado ao passar o mouse */
+    color: var(--cor-destaque); /* Fica dourado/amarelo ao passar o mouse */
 }
 
 /* ==========================================================================
-   Seção Hero (Flexbox para centralizar conteúdo)
+   Seção Hero (Flexbox para centralizar conteúdo)   
    ========================================================================== */
 .hero {
     /* Exemplo: usaremos uma cor sólida até termos a foto de Porto Seguro */
-    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.webp');
+    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.jpg');
     background-size: cover;
     background-position: center;
     height: 70vh;
@@ -87,7 +87,7 @@ body {
     align-items: center;
     text-align: center;
     color: white;
-    padding: 0 20px;
+    padding-top: 120px;
 }
 
 .hero h1 {
@@ -234,4 +234,18 @@ body {
     .galeria-sobre img {
         height: 150px;
     }
+}
+
+/* ==========================================================================
+   Efeito Parallax - Seção Estrutura
+   ========================================================================== */
+.estrutura-parallax {
+    /* A película escura (0.6 de opacidade) vem antes da URL da imagem */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/img/superior1.jpg');
+    
+    /* Configurações do Parallax */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }

@@ -5,19 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pousada Familiar - Porto Seguro, BA</title>
-
     <!-- CSS do Bootstrap via CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
     <!-- Nosso CSS Personalizado (sempre por último!) -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
     <!-- CABEÇALHO -->
     <header id="cabecalho">
-        <div class="logo">Pousada MB</div>
+        <div class="logo">
+            <a href="index.html">
+                <!-- Ajuste o height (altura) conforme a proporção da sua logo -->
+                <img src="assets/img/logor.png" alt="Logo Pousada MB"
+                    style="height: 70px; width: auto; margin-top: -5px; margin-bottom: -5px;">
+            </a>
+        </div>
         <nav>
             <ul>
                 <li><a href="#inicio">Início</a></li>
@@ -32,12 +35,12 @@
         <!-- SEÇÃO 1: HERO (Apresentação de Impacto) -->
         <section id="inicio" class="hero">
             <div class="hero-conteudo">
-                <h1>Seu descanso a poucos passos da praia em Porto Seguro</h1>
-                <p>Kits mobiliadas, confortáveis e com excelente localização para a sua família.</p>
+                <h1>Sinta-se em casa durante a sua viagem</h1>
+                <p>Oferecemos um ambiente familiar e acolhedor, com kits completas e prontas para fazer parte da sua
+                    experiência em Porto Seguro.</p>
                 <a href="disponibilidade.html" class="btn btn-success btn-lg mt-3">Ver Disponibilidade</a>
             </div>
         </section>
-
         <!-- SEÇÃO SOBRE NÓS -->
         <section id="sobre" class="secao">
             <div class="container">
@@ -47,25 +50,27 @@
                     <!-- Coluna da Esquerda (Grade de 4 Imagens) -->
                     <div class="col-md-6 mb-4 mb-md-0">
                         <div class="galeria-sobre">
-                            <img src="assets/img/foto-piscina.jpg" alt="Área de Lazer">
-                            <img src="assets/img/foto-fachada.jpg" alt="Fachada">
-                            <img src="assets/img/foto-area-comum.jpg" alt="Área Comum">
-                            <img src="assets/img/foto-jogos.jpg" alt="Salão de Jogos">
+                            <img src="assets/img/entrada.jpg" alt="Entrada da Pousada">
+                            <img src="assets/img/fachada.jpg" alt="Fachada">
+                            <img src="assets/img/rede.jpg" alt="Rede na Área Comum">
+                            <img src="assets/img/bps.jpg" alt="Porto Seguro Visto de Cima">
                         </div>
                     </div>
-
                     <!-- Coluna da Direita (Textos e Botão) -->
                     <!-- px-lg-5 dá um respiro (espaçamento) entre a foto e o texto em telas grandes -->
                     <div class="col-md-6 px-lg-5">
-                        <h2 class="titulo-sobre">POUSADA MB</h2>
+                        <h2 class="titulo-sobre">RESIDENCIAL BALMAR</h2>
                         <p class="texto-sobre">
-                            Se você procura uma hospedagem em Porto Seguro que una conforto e tranquilidade, a Pousada
-                            MB é uma ótima escolha. Localizada a poucos passos da praia, a pousada oferece um ambiente
-                            acolhedor e familiar, ideal para descansar e aproveitar o melhor da cidade.
+                            O Residencial Balmar nasceu de um sonho familiar. Originalmente,
+                            esta pousada foi o cenário de incontáveis encontros,
+                            férias inesquecíveis e momentos felizes da nossa própria família em Porto Seguro.
                         </p>
                         <p class="texto-sobre mb-4">
-                            Com acomodações aconchegantes e uma excelente estrutura, é o lugar perfeito para curtir a
-                            Bahia com praticidade e bem-estar.
+                            Inspirados por essas lembranças, abrimos nossas portas e investimos continuamente em
+                            melhorias para oferecer uma estrutura de alta qualidade.
+                            Com acomodações aconchegantes e muito conforto, preparamos o ambiente perfeito para você
+                            aproveitar ao máximo as suas férias.
+                            Será um enorme prazer receber a sua família!
                         </p>
                         <!-- O botão usa a cor de destaque (amarelo/laranja) para chamar atenção -->
                         <a href="estrutura.html" class="btn btn-warning text-white fw-bold px-4 py-2">CONHEÇA A NOSSA
@@ -79,7 +84,6 @@
         <!-- SEÇÃO 2: OS KITS -->
         <section id="kits" class="secao">
             <h2 class="text-center mb-5" style="color: var(--cor-secundaria);">Conheça Nossas Acomodações</h2>
-
             <!-- CORREÇÃO: Apenas UMA div .grid-kits envolvendo todos os artigos -->
             <div class="grid-kits">
 
@@ -119,50 +123,52 @@
         </section>
 
         <!-- SEÇÃO 3: ESTRUTURA (Visual Modernizado com Bootstrap) -->
-        <section class="secao">
-            <h2 class="text-center mb-4" style="color: var(--cor-secundaria);">O que oferecemos</h2>
-            <p class="text-center mb-4">Nossa pousada garante que sua estadia seja a mais confortável possível,
-                oferecendo um ambiente acolhedor e com estrutura de qualidade.</p>
-
-            <div class="row text-center g-4">
-                <div class="col-6 col-md-3">
-                    <div class="p-4 border rounded bg-white shadow-sm h-100">
-                        <div class="fs-1 mb-2">📶</div>
-                        <h4 class="fs-6 fw-bold">Wi-Fi Gratuito</h4>
+        <section class="secao estrutura-parallax py-5">
+            <div class="container">
+                <!-- Textos em branco para destacar no fundo com imagem -->
+                <h2 class="text-center mb-4 text-white">O que oferecemos</h2>
+                <p class="text-center mb-5 text-white">
+                    Nossa pousada garante que sua estadia seja a mais confortável possível, oferecendo um ambiente
+                    acolhedor e com estrutura de qualidade.
+                </p>
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <div class="p-4 border rounded bg-white shadow-sm h-100">
+                            <div class="fs-1 mb-2">📶</div>
+                            <h4 class="fs-6 fw-bold">Wi-Fi Gratuito</h4>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-4 border rounded bg-white shadow-sm h-100">
+                            <div class="fs-1 mb-2">❄️</div>
+                            <h4 class="fs-6 fw-bold">Ar-condicionado</h4>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-4 border rounded bg-white shadow-sm h-100">
+                            <div class="fs-1 mb-2">🍳</div>
+                            <h4 class="fs-6 fw-bold">Cozinha Completa</h4>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-4 border rounded bg-white shadow-sm h-100">
+                            <div class="fs-1 mb-2">🚗</div>
+                            <h4 class="fs-6 fw-bold">Estacionamento</h4>
+                        </div>
                     </div>
                 </div>
-                <div class="col-6 col-md-3">
-                    <div class="p-4 border rounded bg-white shadow-sm h-100">
-                        <div class="fs-1 mb-2">❄️</div>
-                        <h4 class="fs-6 fw-bold">Ar-condicionado</h4>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3">
-                    <div class="p-4 border rounded bg-white shadow-sm h-100">
-                        <div class="fs-1 mb-2">🍳</div>
-                        <h4 class="fs-6 fw-bold">Cozinha Completa</h4>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3">
-                    <div class="p-4 border rounded bg-white shadow-sm h-100">
-                        <div class="fs-1 mb-2">🚗</div>
-                        <h4 class="fs-6 fw-bold">Estacionamento</h4>
-                    </div>
-                </div>
-            </div>
         </section>
 
         <!-- SEÇÃO 4: LOCALIZAÇÃO -->
         <section id="localizacao" class="secao">
             <h2 class="text-center mb-4" style="color: var(--cor-secundaria);">Onde Estamos</h2>
-            <p class="text-center mb-4">Localização privilegiada, trazendo mais conforto e praticidade para sua estadia.
+            <p class="text-center mb-4">
+                Apenas 3 km do aeroporto, 3 km do Centro Histórico e 5 km da praia mais próxima.
+                Uma localização privilegiada para tornar sua estadia mais prática,
+                confortável e com fácil acesso ao melhor de Porto Seguro.
             </p>
-            <p class="text-center mb-4">✈️ 1 km do aeroporto</p>
-            <p class="text-center mb-4">🏖️ 5 km da barraca mais próxima</p>
-            <p class="text-center mb-4">⛪ 2 km do centro histórico</p>
-            <p class="text-center mb-4">🍽️ 3 km da passarela do álcool</p>
 
-            <div id="mapa-placeholder" class="rounded shadow-sm overflow-hidden"
+            <div id="mapa-placeholder" class="rounded shadow-sm overflow-hidden mb-4"
                 style="height: 350px; background-color: #eee; text-align: center; line-height: 350px;">
                 <!-- Troque width="1500" por width="100%" -->
                 <iframe
@@ -171,6 +177,11 @@
                     referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
             </div>
+            <!-- Botão posicionado corretamente fora do mapa -->
+            <div class="text-center mt-2">
+                <a href="localizacao.html" class="btn btn-warning text-white fw-bold px-4 py-2">
+                    Saiba mais</a>
+            </div>
 
         </section>
     </main>
@@ -178,10 +189,10 @@
     <!-- RODAPÉ (Trocamos o bg-light pelo visual de vidro da classe "secao") -->
     <footer id="contato" class="secao py-5 mt-5 mb-0" style="border-radius: 12px 12px 0 0;">
         <div class="container text-center">
-
+            <img src="assets/img/logor.png" alt="Logo Pousada MB"
+                style="height: 70px; width: auto; margin-top: -10px; margin-bottom: 10px;">
             <p class="fs-5 fw-semibold mb-4" style="color: var(--cor-secundaria);">Reserve direto conosco e garanta o
                 melhor preço!</p>
-
             <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-5 mb-5">
                 <div class="contato-item">
                     <img src="assets/img/iconmail.png" alt="Email" width="35" class="mb-2">
