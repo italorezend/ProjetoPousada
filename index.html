@@ -5,8 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pousada Familiar - Porto Seguro, BA</title>
+    
     <!-- CSS do Bootstrap via CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Importação do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
     <!-- Nosso CSS Personalizado (sempre por último!) -->
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -92,7 +100,7 @@
                         <img src="assets/img/kit1.jpeg" alt="Foto do Kit 1">
                     </a>
                     <h3>Kit Marcia</h3>
-                    <p>Acomoda até 4 pessoas. Cozinha completa e ar-condicionado.</p>
+                    <p>Acomoda até 4 pessoas. Cozinha para o preparo de refeições simples e ar-condicionado.</p>
                 </article>
 
                 <article class="card-kit">
@@ -100,7 +108,7 @@
                         <img src="assets/img/kit2.jpeg" alt="Foto do Kit 2">
                     </a>
                     <h3>Kit Marta</h3>
-                    <p>Acomoda até 4 pessoas. Cozinha completa e ar-condicionado.</p>
+                    <p>Acomoda até 4 pessoas. Cozinha para o preparo de refeições simples e ar-condicionado.</p>
                 </article>
 
                 <article class="card-kit">
@@ -108,7 +116,7 @@
                         <img src="assets/img/kit3.jpeg" alt="Foto do Kit 3">
                     </a>
                     <h3>Kit Marlene</h3>
-                    <p>Acomoda até 4 pessoas. Cozinha completa e ar-condicionado.</p>
+                    <p>Acomoda até 4 pessoas. Cozinha para o preparo de refeições simples e ar-condicionado.</p>
                 </article>
 
                 <article class="card-kit">
@@ -116,7 +124,7 @@
                         <img src="assets/img/kit4.avif" alt="Foto do Kit 4">
                     </a>
                     <h3>Kit Carlos</h3>
-                    <p>Acomoda até 4 pessoas. Cozinha completa e ar-condicionado.</p>
+                    <p>Acomoda até 4 pessoas. Cozinha para o preparo de refeições simples e ar-condicionado.</p>
                 </article>
 
             </div>
@@ -147,7 +155,7 @@
                     <div class="col-6 col-md-3">
                         <div class="p-4 border rounded bg-white shadow-sm h-100">
                             <div class="fs-1 mb-2">🍳</div>
-                            <h4 class="fs-6 fw-bold">Cozinha Completa</h4>
+                            <h4 class="fs-6 fw-bold">Cozinha para o preparo de refeições simples</h4>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
@@ -163,9 +171,10 @@
         <section id="localizacao" class="secao">
             <h2 class="text-center mb-4" style="color: var(--cor-secundaria);">Onde Estamos</h2>
             <p class="text-center mb-4">
-                Apenas 3 km do aeroporto, 3 km do Centro Histórico e 5 km da praia mais próxima.
-                Uma localização privilegiada para tornar sua estadia mais prática,
-                confortável e com fácil acesso ao melhor de Porto Seguro.
+                Estamos localizados em um bairro seguro e silencioso, ideal para quem busca relaxar.
+                Com uma posição estratégica e de fácil acesso, ficamos a apenas 2 km do aeroporto,
+                1 km da rodoviária e a 5 km das praias. Além de estarmos a 2,9 km do centro,
+                você contará com a conveniência de um posto de combustível a poucos metros da acomodação.
             </p>
 
             <div id="mapa-placeholder" class="rounded shadow-sm overflow-hidden mb-4"
@@ -189,44 +198,55 @@
     <!-- RODAPÉ (Trocamos o bg-light pelo visual de vidro da classe "secao") -->
     <footer id="contato" class="secao py-5 mt-5 mb-0" style="border-radius: 12px 12px 0 0;">
         <div class="container text-center">
-            <img src="assets/img/logor.png" alt="Logo Pousada MB"
+
+            <!-- Logo -->
+            <img src="assets/img/logor.png" alt="Logo Residencial Balmar"
                 style="height: 70px; width: auto; margin-top: -10px; margin-bottom: 10px;">
+
             <p class="fs-5 fw-semibold mb-4" style="color: var(--cor-secundaria);">Reserve direto conosco e garanta o
                 melhor preço!</p>
-            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-5 mb-5">
-                <div class="contato-item">
-                    <img src="assets/img/iconmail.png" alt="Email" width="35" class="mb-2">
-                    <br>
-                    <span class="fw-medium">residencialmbsilva@gmail.com</span>
-                </div>
-                <div class="contato-item">
-                    <a href="https://www.instagram.com/pousadamb/">
-                        <img src="assets/img/iconinsta.png" alt="Instagram" width="35" class="mb-2">
-                    </a>
-                    <br>
-                    <span class="fw-medium">@pousadamb</span>
-                </div>
-                <div class="contato-item">
-                    <a
-                        href="https://www.airbnb.com.br/users/profile/1740198183528175038?previous_page_name=PdpHomeMarketplace">
-                        <img src="assets/img/airbnb.png" alt="Airbnb" width="35" class="mb-2">
-                    </a>
-                    <br>
-                    <span class="fw-medium"><a
-                            href="https://www.airbnb.com.br/users/profile/1740198183528175038?previous_page_name=PdpHomeMarketplace"
-                            target="_blank" class="text-decoration-none text-body">Ver no Airbnb</a></span>
-                </div>
+
+            <!-- MÁGICA AQUI: Uma única div super compacta com ícones ao lado do texto -->
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 gap-md-5 mb-4 fw-medium">
+
+                <span>
+                    <img src="assets/img/iconwpp.png" alt="WhatsApp" width="24" class="me-2 mb-1">(61) 99564-1608
+                </span>
+
+                <span>
+                    <img src="assets/img/iconmail.png" alt="Email" width="24"
+                        class="me-2 mb-1">residencialmbsilva@gmail.com
+                </span>
+
+                <a href="https://www.instagram.com/residencialbalmar" target="_blank"
+                    class="text-decoration-none text-body">
+                    <img src="assets/img/iconinsta.png" alt="Instagram" width="24" class="me-2 mb-1">@residencialbalmar
+                </a>
+
+                <a href="https://linktr.ee/ResidencialBalmar" target="_blank" class="text-decoration-none text-body">
+                    <img src="assets/img/airbnb.png" alt="Airbnb" width="24" class="me-2 mb-1">Ver no Airbnb
+                </a>
+
             </div>
 
+            <!-- Linha divisória e Endereço -->
+            <hr class="w-75 mx-auto text-muted my-4">
+
+            <p class="text-muted mb-4">
+                <i class="fas fa-map-marker-alt text-warning fs-5 me-2"></i> Rua da Jaqueira, 9 - Bairro Tabapiri, Porto
+                Seguro - BA, 45810-000
+            </p>
+
+            <!-- Direitos de Autor -->
             <div class="direitos text-muted">
-                <p class="mb-0">&copy; 2026 Pousada MB - Todos os direitos reservados.</p>
+                <p class="mb-0">&copy; 2026 Residencial Balmar - Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
 
     <!-- BOTÃO FLUTUANTE ATUALIZADO (Uso de Flexbox para alinhar ícone e texto) -->
     <a href="contato.html" class="btn-whatsapp-flutuante d-flex align-items-center gap-2">
-        <img src="assets/img/iconwpp.png" alt="WhatsApp" width="24" height="24">
+        <img src="assets/img/wpp.png" alt="WhatsApp" width="24" height="24">
         Fazer uma Pergunta
     </a>
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Variáveis e Reset Básico
+   1. Variáveis e Reset Básico
    ========================================================================== */
 :root {
     --cor-primaria: #dbebe4; /* Verde mato intenso e elegante */
@@ -14,7 +14,7 @@ html {
 }
 
 body {
-    font-family: var(--fonte-principal);
+    font-family: 'Open Sans', sans-serif; /* Fonte padrão para textos gerais e parágrafos */
     color: var(--cor-texto);    
     background-color: var(--cor-fundo); 
     background-size: cover;
@@ -24,8 +24,13 @@ body {
     padding: 0;
 }
 
+/* Tipografia Global para Títulos (Mais limpo, sem precisar repetir no código todo) */
+h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
+    font-family: 'Montserrat', sans-serif;
+}
+
 /* ==========================================================================
-   Cabeçalho (Header) usando Flexbox
+   2. Cabeçalho (Header) usando Flexbox
    ========================================================================== */
 #cabecalho {
     display: flex;
@@ -33,24 +38,22 @@ body {
     align-items: center;
     padding: 0.3rem 5%;
     
-    /* MÁGICA AQUI: Fundo verde mato transparente com desfoque (Glassmorphism) */
-    /* Se quiser o fundo 100% transparente sem o verde, troque a linha abaixo por: background-color: transparent; */
+    /* Fundo verde mato transparente com desfoque (Glassmorphism) */
     background-color: rgba(0, 119, 71, 0.523);
     backdrop-filter: blur(8px); 
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
     
-    /* POSICIONAMENTO PARA SOBREPOSIÇÃO */
     position: absolute;
     top: 0;
-    left: 0;        /* Faltava isso */
-    width: 100%;    /* Faltava isso para ocupar a tela toda */
+    left: 0;
+    width: 100%;
     z-index: 1000;
 }
 
 #cabecalho .logo {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #ffffff; /* Forçado para branco */
+    color: #ffffff;
 }
 
 #cabecalho nav ul {
@@ -63,21 +66,20 @@ body {
 
 #cabecalho nav a {
     text-decoration: none;
-    color: #ffffff; /* Forçado para branco para destacar na foto/fundo */
-    font-weight: 1000;
+    color: #ffffff; 
+    font-weight: 700;
     transition: color 0.3s;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); /* Sombra sutil para não sumir nas partes claras da foto do coqueiro */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
 }
 
 #cabecalho nav a:hover {
-    color: var(--cor-destaque); /* Fica dourado/amarelo ao passar o mouse */
+    color: var(--cor-destaque);
 }
 
 /* ==========================================================================
-   Seção Hero (Flexbox para centralizar conteúdo)   
+   3. Seção Hero
    ========================================================================== */
 .hero {
-    /* Exemplo: usaremos uma cor sólida até termos a foto de Porto Seguro */
     background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.jpg');
     background-size: cover;
     background-position: center;
@@ -91,21 +93,23 @@ body {
 }
 
 .hero h1 {
+    font-weight: 600;
     font-size: clamp(2rem, 5vw, 3.5rem); /* Tipografia responsiva */
     margin-bottom: 1rem;
 }
 
 /* ==========================================================================
-   Seção de Kits (CSS Grid)
+   4. Estrutura Geral e Seção de Kits (Grid)
    ========================================================================== */
 .secao {
     padding: 5rem 5%;
     background-color: rgba(255, 255, 255, 0.93); /* Fundo branco levemente transparente */
-    border-radius: 12px; /* Bordas arredondadas e modernas */
+    border-radius: 12px;
     margin: 2rem 5%; /* Descola as seções das bordas da tela */
 }
 
 .secao h2 {
+    font-weight: 600;
     text-align: center;
     margin-bottom: 3rem;
     color: var(--cor-secundaria);
@@ -113,9 +117,7 @@ body {
 
 .grid-kits {
     display: grid;
-    /* Grid mágico responsivo: cria colunas de no mínimo 300px.
-       Se a tela crescer, ele adiciona mais colunas. Se diminuir, ele empilha. */
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid mágico responsivo */
     gap: 2rem;
 }
 
@@ -128,37 +130,81 @@ body {
 }
 
 .card-kit:hover {
-    transform: translateY(-5px); /* Efeito sutil ao passar o mouse */
+    transform: translateY(-5px);
 }
 
 .card-kit img {
     width: 100%;
     height: 200px;
-    object-fit: cover; /* Garante que a foto não distorça */
-}
-
-.card-kit h3, .card-kit p {
-    padding: 0 1rem;
+    object-fit: cover;
 }
 
 .card-kit h3 {
+    font-weight: 700; 
     margin-top: 1rem;
     font-size: 1.2rem;
+    padding: 0 1rem;
 }
 
 .card-kit p {
     color: #666;
     margin-bottom: 1.5rem;
+    padding: 0 1rem;
+    font-weight: 400; /* Peso normal de leitura puxando a fonte Open Sans */
 }
 
 /* ==========================================================================
-   Botão Flutuante do WhatsApp
+   5. Seção Sobre Nós (Galeria e Textos)
+   ========================================================================== */
+.galeria-sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.galeria-sobre img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.titulo-sobre {
+    font-weight: 700; 
+    color: var(--cor-secundaria);
+    letter-spacing: 2px;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.texto-sobre {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   6. Efeito Parallax - Seção Estrutura
+   ========================================================================== */
+.estrutura-parallax {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/img/superior1.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ==========================================================================
+   7. Botão Flutuante do WhatsApp
    ========================================================================== */
 .btn-whatsapp-flutuante {
     position: fixed;
     bottom: 30px;
     right: 30px;
-    background-color: #25D366; /* Verde oficial do WhatsApp */
+    background-color: #25D366;
     color: white;
     padding: 12px 24px;
     border-radius: 50px;
@@ -176,7 +222,8 @@ body {
 }
 
 /* ==========================================================================
-   Responsividade (Media Queries)
+   8. Responsividade (Dispositivos Móveis) 
+   *Deve ficar sempre no final do arquivo*
    ========================================================================== */
 @media (max-width: 768px) {
     #cabecalho {
@@ -189,63 +236,9 @@ body {
         justify-content: center;
         gap: 1rem;
     }
-}
 
-/* ==========================================================================
-   Seção Sobre Nós (Layout 2 Colunas + Grid 2x2)
-   ========================================================================== */
-
-/* Monta o mosaico perfeito de 4 fotos */
-.galeria-sobre {
-    display: grid;
-    grid-template-columns: 1fr 1fr; /* Duas colunas de tamanhos iguais */
-    gap: 10px; /* Espaço pequeno entre as fotos, como na referência */
-}
-
-/* Padroniza o tamanho das imagens para não quebrar o layout */
-.galeria-sobre img {
-    width: 100%;
-    height: 220px; /* Trava a altura para todas ficarem alinhadas */
-    object-fit: cover; /* Corta a imagem perfeitamente sem achatar */
-    border-radius: 4px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-}
-
-/* Tipografia do Título (Clássica e Espaçada) */
-.titulo-sobre {
-    font-family: 'Georgia', 'Times New Roman', serif;
-    color: var(--cor-primaria); /* Usa o verde mato que configuramos antes */
-    letter-spacing: 4px; /* Espaça as letras como na referência */
-    font-size: 2.2rem;
-    margin-bottom: 1.5rem;
-    text-transform: uppercase;
-}
-
-/* Tipografia do Texto Base */
-.texto-sobre {
-    font-size: 1.05rem;
-    line-height: 1.8; /* Aumenta o espaço entre as linhas para facilitar a leitura */
-    color: #444; /* Cinza escuro, mais suave que o preto puro */
-    text-align: justify;
-}
-
-/* Ajuste de altura das imagens para telas de celular (para não ficarem gigantes) */
-@media (max-width: 768px) {
+    /* Reduz a altura das fotos da seção 'Sobre' no celular */
     .galeria-sobre img {
         height: 150px;
     }
-}
-
-/* ==========================================================================
-   Efeito Parallax - Seção Estrutura
-   ========================================================================== */
-.estrutura-parallax {
-    /* A película escura (0.6 de opacidade) vem antes da URL da imagem */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/img/superior1.jpg');
-    
-    /* Configurações do Parallax */
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
 }

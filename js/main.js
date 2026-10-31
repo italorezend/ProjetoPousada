@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const pergunta = document.getElementById('pergunta').value;
 
             // 2. Número da pousada (Coloque o número real aqui, com código do país 55 e DDD)
-            const numeroPousada = "5573999999999"; // Exemplo de número da Bahia
+            const numeroPousada = "5561995641608";
 
             // 3. Montar o texto formatado para o WhatsApp
             // Usamos *texto* para negrito no WhatsApp
@@ -60,8 +60,8 @@ document.addEventListener('DOMContentLoaded', function() {
             const checkinFormatado = checkinBruto.split('-').reverse().join('/');
             const checkoutFormatado = checkoutBruto.split('-').reverse().join('/');
 
-            // 3. Número da Pousada MB
-            const numeroPousada = "5573999999999"; // Coloque o número real aqui
+            // 3. Número da Pousada BM
+            const numeroPousada = "5561995641608"; // Coloque o número real aqui
 
             // 4. Montar a mensagem profissional para o WhatsApp
             const mensagem = `Olá, vim pelo site da Pousada MB e gostaria de consultar a disponibilidade!\n\n` +
