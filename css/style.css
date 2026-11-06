@@ -80,7 +80,7 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
    3. Seção Hero
    ========================================================================== */
 .hero {
-    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.jpg');
+    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.webp');
     background-size: cover;
     background-position: center;
     height: 70vh;
@@ -190,7 +190,7 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
    6. Efeito Parallax - Seção Estrutura
    ========================================================================== */
 .estrutura-parallax {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/img/superior1.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../assets/img/superior1.webp');
     background-attachment: fixed;
     background-position: center;
     background-repeat: no-repeat;
