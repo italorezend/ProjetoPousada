@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
             // 1. Capturar os valores digitados pelo usuário
             const nome = document.getElementById('nome').value;
-            const telefone = document.getElementById('telefone').value;
             const assunto = document.getElementById('assunto').value;
             const pergunta = document.getElementById('pergunta').value;
 
@@ -24,7 +23,6 @@ document.addEventListener('DOMContentLoaded', function() {
             // Usamos *texto* para negrito no WhatsApp
             const mensagem = `Olá, vim pelo site da Pousada!\n\n` +
                              `*Nome:* ${nome}\n` +
-                             `*Telefone:* ${telefone}\n` +
                              `*Assunto:* ${assunto}\n\n` +
                              `*Mensagem:*\n${pergunta}`;
 
@@ -49,7 +47,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
             // 1. Capturar os valores
             const nome = document.getElementById('nome').value;
-            const telefone = document.getElementById('telefone').value;
             const acomodacao = document.getElementById('acomodacao').value;
             
             // 2. Pegar as datas e formatar para o padrão brasileiro (DD/MM/AAAA)
@@ -66,7 +63,6 @@ document.addEventListener('DOMContentLoaded', function() {
             // 4. Montar a mensagem profissional para o WhatsApp
             const mensagem = `Olá, vim pelo site da Pousada MB e gostaria de consultar a disponibilidade!\n\n` +
                              `*Nome:* ${nome}\n` +
-                             `*Telefone:* ${telefone}\n` +
                              `*Acomodação:* ${acomodacao}\n` +
                              `*Check-in:* ${checkinFormatado}\n` +
                              `*Check-out:* ${checkoutFormatado}`;

@@ -4,21 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- NOME ATUALIZADO -->
     <title>Localização - Residencial Balmar</title>
-    
+
     <!-- Bootstrap para o layout e carrossel -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- MÁGICA AQUI: Importação do FontAwesome (Para os ícones de mapa e check funcionarem) -->
+
+    <!-- FontAwesome (ícones de mapa e interface) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Importação do Google Fonts -->
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap"
         rel="stylesheet">
-    
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -28,8 +27,7 @@
     <header id="cabecalho">
         <div class="logo">
             <a href="index.html">
-                <!-- Ajuste o height (altura) conforme a proporção da sua logo -->
-                <img src="assets/img/logor.png" alt="Logo Pousada MB"
+                <img src="assets/img/logor.png" alt="Logo Residencial Balmar"
                     style="height: 70px; width: auto; margin-top: -5px; margin-bottom: -5px;">
             </a>
         </div>
@@ -45,14 +43,14 @@
 
     <main>
         <!-- CAPA (HERO) -->
-        <section class="hero" style="height: 40vh;">
+        <section id="inicio" class="hero" style="height: 40vh;">
             <div class="hero-conteudo">
                 <h1>LOCALIZAÇÃO</h1>
                 <p>No coração de Porto Seguro, perto de tudo o que você precisa para uma viagem perfeita.</p>
             </div>
         </section>
 
-        <!-- SEÇÃO 1: MAPA, FOTOS DO LOCAL E DISTÂNCIAS -->
+        <!-- SEÇÃO 1: MAPA E PONTOS DE INTERESSE -->
         <section class="secao">
             <div class="container">
 
@@ -60,61 +58,41 @@
                 <div class="row mb-5 pb-4 border-bottom">
                     <div class="col-12">
                         <h2 class="titulo-sobre text-center mb-4" style="font-size: 2rem;">ONDE ESTAMOS</h2>
-                        <!-- O iframe do Google Maps substitui este placeholder -->
                         <div id="mapa-placeholder" class="rounded shadow-sm overflow-hidden"
                             style="height: 450px; background-color: #e9ecef; display: flex; align-items: center; justify-content: center;">
-
-                            <!-- Troque width="1500" por width="100%" -->
                             <iframe
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.799000524395!2d-39.07949746452905!3d-16.435031555956687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7369300614410c3%3A0xc030d3c0a04efa0!2sResidencial%20Balmar!5e0!3m2!1spt-BR!2sbr!4v1792678886249!5m2!1spt-BR!2sbr"
                                 width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
                                 referrerpolicy="strict-origin-when-cross-origin">
                             </iframe>
-
                         </div>
                     </div>
                 </div>
 
-                <!-- Pontos de Interesse - Grid de Cartões -->
+                <!-- Pontos de Interesse - Grid de Cartões (ordem crescente de distância) -->
                 <div id="distancias" class="mt-5">
 
                     <!-- Cabeçalho da Seção -->
                     <div class="text-center mb-5">
                         <h3 class="fw-bold mb-3" style="color: var(--cor-secundaria);">Pontos de Interesse</h3>
-                        <hr class="mx-auto" style="width: 50px; border: 2px solid var(--cor-primaria); opacity: 1;">
-                        <p class="texto-sobre mt-3">
+                        <hr class="mx-auto" style="width: 50px; border: 2px solid var(--cor-secundaria); opacity: 1;">
+                        <p class="texto-sobre text-center mt-3">
                             Nossa localização é estratégica! Você estará hospedado perto das principais vias de acesso,
                             supermercados, praias e pontos turísticos.
                         </p>
                     </div>
 
-                    <!-- Grid Responsivo (1 coluna no celular, 2 no tablet, 3 a 4 no PC) -->
+                    <!-- Grid Responsivo -->
                     <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
 
                         <!-- Local 1: Posto 1500 -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-                                <!-- A imagem vai aqui. Ajuste o nome do arquivo src -->
-                                <img src="assets/img/posto.webp" class="card-img-top" alt="Posto de combustível"
+                                <img src="assets/img/posto.webp" class="card-img-top" alt="Posto 1500" loading="lazy"
                                     style="height: 180px; object-fit: cover; object-position: right;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Posto">⛽Posto 1500
-                                    </h6>
-                                    <span class="badge bg-warning text-dark">0,2 km</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Local 1: Aeroporto -->
-                        <div class="col">
-                            <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-                                <!-- A imagem vai aqui. Ajuste o nome do arquivo src -->
-                                <img src="assets/img/aeroporto.webp" class="card-img-top"
-                                    alt="Aeroporto de Porto Seguro" style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Aeroporto">✈️ Aeroporto
-                                    </h6>
-                                    <span class="badge bg-warning text-dark">2,7 km</span>
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Posto 1500">⛽ Posto 1500</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">0,2 km</span>
                                 </div>
                             </div>
                         </div>
@@ -123,74 +101,84 @@
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
                                 <img src="assets/img/centrohist.webp" class="card-img-top" alt="Centro Histórico"
-                                    style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Centro Histórico">⛪ Centro
-                                        Histórico</h6>
-                                    <span class="badge bg-warning text-dark">1,7 km</span>
+                                    loading="lazy" style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Centro Histórico">⛪ Centro Histórico</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">1,7 km</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Local 3: Passarela -->
+                        <!-- Local 3: Aeroporto -->
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                                <img src="assets/img/aeroporto.webp" class="card-img-top"
+                                    alt="Aeroporto de Porto Seguro" loading="lazy"
+                                    style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Aeroporto">✈️ Aeroporto</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">2,7 km</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Local 4: Passarela do Descobrimento -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
                                 <img src="assets/img/passarela1.webp" class="card-img-top"
-                                    alt="Passarela do Descobrimento" style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Passarela">🍽️ Passarela do Descobrimento
-                                    </h6>
-                                    <span class="badge bg-warning text-dark">3,0 km</span>
+                                    alt="Passarela do Descobrimento" loading="lazy"
+                                    style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Passarela do Descobrimento">🍽️ Passarela do Descobrimento</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">3,0 km</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Local 4: Balsa -->
+                        <!-- Local 5: Balsa para Arraial d'Ajuda -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-                                <img src="assets/img/balsa.webp" class="card-img-top" alt="Balsa Arraial d'Ajuda"
-                                    style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Balsa">⛴️ Balsa para Arraial d'Ajuda
-                                    </h6>
-                                    <span class="badge bg-warning text-dark">3,5 km</span>
+                                <img src="assets/img/balsa.webp" class="card-img-top" alt="Balsa para Arraial d'Ajuda"
+                                    loading="lazy" style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Balsa para Arraial d'Ajuda">⛴️ Balsa para Arraial d'Ajuda</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">3,5 km</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Local 5: Praia do Mundai -->
+                        <!-- Local 6: Praia do Mundaí -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
-                                <img src="assets/img/praia_mundai.webp" class="card-img-top" alt="Praia do Mundai"
-                                    style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Praia do Mundai">🏖️ Praia
-                                        do Mundai</h6>
-                                    <span class="badge bg-warning text-dark">6,0 km</span>
+                                <img src="assets/img/praia_mundai.webp" class="card-img-top" alt="Praia do Mundaí"
+                                    loading="lazy" style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Praia do Mundaí">🏖️ Praia do Mundaí</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">6,0 km</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Local 6: Axé Moi -->
+                        <!-- Local 7: Axé Moi -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
                                 <img src="assets/img/praia_axemoi.webp" class="card-img-top" alt="Axé Moi"
-                                    style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
+                                    loading="lazy" style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
                                     <h6 class="card-title mb-0 fw-bold" title="Axé Moi">🏖️ Axé Moi</h6>
-                                    <span class="badge bg-warning text-dark">8,3 km</span>
+                                    <span class="badge bg-warning text-dark text-nowrap">8,3 km</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Local 7: Santa Cruz Cabrália -->
+                        <!-- Local 8: Santa Cruz Cabrália -->
                         <div class="col">
                             <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
                                 <img src="assets/img/cabralia.webp" class="card-img-top" alt="Santa Cruz Cabrália"
-                                    style="height: 180px; object-fit: cover;">
-                                <div class="card-body d-flex justify-content-between align-items-center">
-                                    <h6 class="card-title mb-0 fw-bold" title="Cabrália">📍 Cabrália</h6>
-                                    <span class="badge bg-warning text-dark">22,0 km</span>
+                                    loading="lazy" style="height: 180px; object-fit: cover;">
+                                <div class="card-body d-flex justify-content-between align-items-center gap-2">
+                                    <h6 class="card-title mb-0 fw-bold" title="Santa Cruz Cabrália">📍 Cabrália</h6>
+                                    <span class="badge bg-warning text-dark text-nowrap">22,0 km</span>
                                 </div>
                             </div>
                         </div>
@@ -200,36 +188,37 @@
             </div>
         </section>
 
-        <!-- SEÇÃO 2: SOBRE A CIDADE (Carrossel Esquerda / Texto Direita) -->
-        <section class="secao bg-claro">
+        <!-- SEÇÃO 2: SOBRE A CIDADE -->
+        <section class="secao">
             <div class="container">
-                <div class="row align-items-start mb-5 pb-5 border-bottom flex-md-row-reverse">
+                <div class="row align-items-start flex-md-row-reverse">
 
-                    <!-- COLUNA DA IMAGEM: A mágica do Sticky acontece aqui -->
-                    <div class="col-md-6 mb-4 mb-md-0" style="position: sticky; top: 120px;">
+                    <!-- Coluna da Imagem (Sticky apenas no PC/Tablet para não cobrir o texto no celular) -->
+                    <div class="col-md-6 mb-4 mb-md-0 sticky-md-top" style="top: 120px; z-index: 1;">
                         <div id="carrosselPortoSeguro" class="carousel slide shadow rounded overflow-hidden"
                             data-bs-ride="carousel">
 
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
-                                    <img src="assets/img/axemoi.webp" class="d-block w-100" alt="Praia"
-                                        style="height: 400px; object-fit: cover;">
+                                    <img src="assets/img/axemoi.webp" class="d-block w-100" alt="Praia de Porto Seguro"
+                                        loading="lazy" style="height: 400px; object-fit: cover;">
                                 </div>
                                 <div class="carousel-item">
                                     <img src="assets/img/centro.webp" class="d-block w-100" alt="Centro Histórico"
-                                        style="height: 400px; object-fit: cover;">
+                                        loading="lazy" style="height: 400px; object-fit: cover;">
                                 </div>
                                 <div class="carousel-item">
                                     <img src="assets/img/passarela.webp" class="d-block w-100"
-                                        alt="Passarela do Descobrimento" style="height: 400px; object-fit: cover;">
+                                        alt="Passarela do Descobrimento" loading="lazy"
+                                        style="height: 400px; object-fit: cover;">
                                 </div>
                                 <div class="carousel-item">
                                     <img src="assets/img/trancoso.webp" class="d-block w-100" alt="Igreja de Trancoso"
-                                        style="height: 400px; object-fit: cover;">
+                                        loading="lazy" style="height: 400px; object-fit: cover;">
                                 </div>
                                 <div class="carousel-item">
                                     <img src="assets/img/caraiva.webp" class="d-block w-100" alt="Caraíva"
-                                        style="height: 400px; object-fit: cover;">
+                                        loading="lazy" style="height: 400px; object-fit: cover;">
                                 </div>
                             </div>
 
@@ -249,9 +238,9 @@
 
                     <!-- Coluna Esquerda: Texto sobre Porto Seguro -->
                     <div class="col-md-6 px-lg-5">
-                        <h2 class="titulo-sobre mb-2" style="font-size: 2rem;">CONHEÇA PORTO SEGURO</h2>
+                        <h2 class="titulo-sobre text-start mb-2" style="font-size: 2rem;">CONHEÇA PORTO SEGURO</h2>
                         <hr
-                            style="width: 50px; border: 2px solid var(--cor-primaria); opacity: 1; margin-bottom: 1.5rem;">
+                            style="width: 50px; border: 2px solid var(--cor-secundaria); opacity: 1; margin-bottom: 1.5rem;">
 
                         <p class="texto-sobre mb-3">
                             Berço da história do Brasil, Porto Seguro é um destino que encanta a todos. Aqui você
@@ -259,15 +248,18 @@
                             gastronomia inesquecível.
                         </p>
                         <p class="texto-sobre mb-4">
-                            Durante o dia, a orla atende a todos os perfis. Se você busca diversão, as famosas mega
-                            barracas Axé Moi e Tôa Tôa garantem o agito à beira-mar com muita música e coreografias.
+                            Durante o dia, a orla atende a todos os perfis. Se você busca diversão, as famosas
+                            megabarracas Axé Moi e Tôa Tôa garantem o agito à beira-mar com muita música e coreografias.
                             Já para quem prefere relaxar longe do barulho, as águas calmas de Mundaí, Coroa Vermelha,
-                            Barramares e da Praia do Mutá são o refúgio perfeito.
-                            E para os amantes de ondas mais agitadas, as praias de Cabrália são a escolha ideal.
+                            Barramares e da Praia do Mutá são o refúgio perfeito. E para os amantes de ondas mais
+                            agitadas, as praias de Cabrália são a escolha ideal.
                         </p>
                         <p class="texto-sobre mb-4">
-                            À noite, a Passarela do Descobrimento ganha vida com feiras de artesanato, drinks típicos e muita alegria. Além disso, você tem a opção de fazer bate-voltas inesquecíveis para destinos vizinhos charmosos, como Arraial d'Ajuda, Trancoso e Caraíva, que oferecem novos tipos de entretenimento e praias exuberantes. 
-                            Hospedando-se no Residencial Balmar, você tem fácil acesso a tudo isso!
+                            À noite, a Passarela do Descobrimento ganha vida com feiras de artesanato, drinks típicos e
+                            muita alegria. Além disso, você tem a opção de fazer bate-voltas inesquecíveis para destinos
+                            vizinhos charmosos, como Arraial d'Ajuda, Trancoso e Caraíva, que oferecem novos tipos de
+                            entretenimento e praias exuberantes. Hospedando-se no Residencial Balmar, você tem fácil
+                            acesso a tudo isso!
                         </p>
 
                         <a href="disponibilidade.html" class="btn btn-warning text-white fw-bold px-4 py-2">GARANTA SUA
@@ -283,37 +275,30 @@
     <footer id="contato" class="secao py-5 mt-5 mb-0" style="border-radius: 12px 12px 0 0;">
         <div class="container text-center">
 
-            <!-- Logo -->
             <img src="assets/img/logor.png" alt="Logo Residencial Balmar"
                 style="height: 70px; width: auto; margin-top: -10px; margin-bottom: 10px;">
 
             <p class="fs-5 fw-semibold mb-4" style="color: var(--cor-secundaria);">Reserve direto conosco e garanta o
                 melhor preço!</p>
 
-            <!-- MÁGICA AQUI: Uma única div super compacta com ícones ao lado do texto -->
             <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 gap-md-5 mb-4 fw-medium">
-
                 <span>
                     <img src="assets/img/iconwpp.png" alt="WhatsApp" width="24" class="me-2 mb-1">(61) 99564-1608
                 </span>
-
                 <span>
                     <img src="assets/img/iconmail.png" alt="Email" width="24"
                         class="me-2 mb-1">residencialmbsilva@gmail.com
                 </span>
-
-                <a href="https://www.instagram.com/residencialbalmar" target="_blank"
+                <a href="https://www.instagram.com/residencialbalmar" target="_blank" rel="noopener noreferrer"
                     class="text-decoration-none text-body">
                     <img src="assets/img/iconinsta.png" alt="Instagram" width="24" class="me-2 mb-1">@residencialbalmar
                 </a>
-
-                <a href="https://linktr.ee/ResidencialBalmar" target="_blank" class="text-decoration-none text-body">
+                <a href="https://linktr.ee/ResidencialBalmar" target="_blank" rel="noopener noreferrer"
+                    class="text-decoration-none text-body">
                     <img src="assets/img/airbnb.png" alt="Airbnb" width="24" class="me-2 mb-1">Ver no Airbnb
                 </a>
-
             </div>
 
-            <!-- Linha divisória e Endereço -->
             <hr class="w-75 mx-auto text-muted my-4">
 
             <p class="text-muted mb-4">
@@ -321,19 +306,19 @@
                 Seguro - BA, 45810-000
             </p>
 
-            <!-- Direitos de Autor -->
             <div class="direitos text-muted">
                 <p class="mb-0">&copy; 2026 Residencial Balmar - Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <!-- BOTÃO FLUTUANTE ATUALIZADO (Uso de Flexbox para alinhar ícone e texto) -->
+    <!-- BOTÃO FLUTUANTE -->
     <a href="contato.html" class="btn-whatsapp-flutuante d-flex align-items-center gap-2">
         <img src="assets/img/wpp.png" alt="WhatsApp" width="24" height="24">
         Fazer uma Pergunta
     </a>
-    <!-- Scripts do Bootstrap -->
+
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/main.js"></script>
 
