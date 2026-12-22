@@ -221,6 +221,15 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     transform: scale(1.05);
 }
 
+/* Garante contraste da logo em fundos escuros e no tema escuro */
+/* Aplica o selo claro apenas onde o arquivo logor.png for usado */
+img[src*="logor.png"] {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 6px 14px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
 /* ==========================================================================
    8. Responsividade e Acessibilidade
    *Deve ficar sempre no final do arquivo*
