@@ -4,19 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>Residencial Balmar - Porto Seguro, BA</title>
 
     <!-- Bootstrap para o layout -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
     <!-- FontAwesome (ícones de comodidades e mapa) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap"
         rel="stylesheet">
+
+    <!-- favicon -->
+    <link rel="icon" href="assets/img/logor.png" type="image/png">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -61,8 +71,8 @@
                     <div class="col-md-6 mb-4 mb-md-0">
                         <div class="galeria-sobre">
                             <img src="assets/img/entrada.webp" alt="Entrada do Residencial Balmar" loading="lazy">
-                            <img src="assets/img/fachada.webp" alt="Fachada do Residencial Balmar" loading="lazy">
-                            <img src="assets/img/rede.webp" alt="Rede na área comum" loading="lazy">
+                            <img src="assets/img/area_externa1.webp" alt="Fachada do Residencial Balmar" loading="lazy">
+                            <img src="assets/img/varanda_superior.webp" alt="Varanda Superior" loading="lazy">
                             <img src="assets/img/bps.webp" alt="Vista aérea de Porto Seguro" loading="lazy">
                         </div>
                     </div>
@@ -70,7 +80,8 @@
                     <!-- Coluna da Direita (Textos e Botão) -->
                     <div class="col-md-6 px-lg-5">
                         <h2 class="titulo-sobre text-start mb-2">RESIDENCIAL BALMAR</h2>
-                        <hr style="width: 60px; border: 2px solid var(--cor-secundaria); opacity: 1; margin-bottom: 1.5rem;">
+                        <hr
+                            style="width: 60px; border: 2px solid var(--cor-secundaria); opacity: 1; margin-bottom: 1.5rem;">
 
                         <p class="texto-sobre">
                             O Residencial Balmar nasceu de um sonho familiar. Originalmente, este espaço foi o cenário
@@ -103,7 +114,8 @@
                             <img src="assets/img/apmarcia.webp" alt="Kit Márcia" loading="lazy">
                         </a>
                         <h3>Kit Márcia</h3>
-                        <p>Acomoda até 3 pessoas no térreo. Conta com ar-condicionado, TV Smart e minicozinha equipada.</p>
+                        <p>Acomoda até 3 pessoas no térreo. Conta com ar-condicionado, TV Smart e minicozinha equipada.
+                        </p>
                     </article>
 
                     <article class="card-kit">
@@ -111,7 +123,8 @@
                             <img src="assets/img/apmarta.webp" alt="Kit Marta" loading="lazy">
                         </a>
                         <h3>Kit Marta</h3>
-                        <p>Acomoda até 4 pessoas no térreo. Conta com ar-condicionado, TV Smart e minicozinha equipada.</p>
+                        <p>Acomoda até 4 pessoas no térreo. Conta com ar-condicionado, TV Smart e minicozinha equipada.
+                        </p>
                     </article>
 
                     <article class="card-kit">
@@ -119,7 +132,8 @@
                             <img src="assets/img/apmarlene.webp" alt="Kit Marlene" loading="lazy">
                         </a>
                         <h3>Kit Marlene</h3>
-                        <p>Acomoda até 4 pessoas no andar superior, com duas camas de casal, ar-condicionado e minicozinha.</p>
+                        <p>Acomoda até 4 pessoas no andar superior, com duas camas de casal, ar-condicionado e
+                            minicozinha.</p>
                     </article>
 
                     <article class="card-kit">
@@ -127,7 +141,8 @@
                             <img src="assets/img/apcarlos1.webp" alt="Kit Carlos" loading="lazy">
                         </a>
                         <h3>Kit Carlos</h3>
-                        <p>Acomoda até 4 pessoas no andar superior. Climatizado, silencioso, com TV Smart e minicozinha.</p>
+                        <p>Acomoda até 4 pessoas no andar superior. Climatizado, silencioso, com TV Smart e minicozinha.
+                        </p>
                     </article>
 
                 </div>
@@ -144,25 +159,29 @@
                 </p>
                 <div class="row text-center g-4">
                     <div class="col-6 col-md-3">
-                        <div class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div
+                            class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
                             <i class="fas fa-wifi fs-1 mb-3" style="color: var(--cor-secundaria);"></i>
                             <h4 class="fs-6 fw-bold mb-0">Wi-Fi Gratuito</h4>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
-                        <div class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div
+                            class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
                             <i class="fas fa-snowflake fs-1 mb-3" style="color: var(--cor-secundaria);"></i>
                             <h4 class="fs-6 fw-bold mb-0">Ar-condicionado</h4>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
-                        <div class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div
+                            class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
                             <i class="fas fa-utensils fs-1 mb-3" style="color: var(--cor-secundaria);"></i>
                             <h4 class="fs-6 fw-bold mb-0">Minicozinha equipada</h4>
                         </div>
                     </div>
                     <div class="col-6 col-md-3">
-                        <div class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div
+                            class="p-4 border rounded bg-white shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
                             <i class="fas fa-car fs-1 mb-3" style="color: var(--cor-secundaria);"></i>
                             <h4 class="fs-6 fw-bold mb-0">Estacionamento privativo</h4>
                         </div>
@@ -184,8 +203,7 @@
 
                 <div id="mapa-placeholder" class="rounded shadow-sm overflow-hidden mb-4"
                     style="height: 350px; background-color: #eee;">
-                    <iframe
-                        title="Mapa de localização do Residencial Balmar"
+                    <iframe title="Mapa de localização do Residencial Balmar"
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.799000524395!2d-39.07949746452905!3d-16.435031555956687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7369300614410c3%3A0xc030d3c0a04efa0!2sResidencial%20Balmar!5e0!3m2!1spt-BR!2sbr!4v1792678886249!5m2!1spt-BR!2sbr"
                         width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
                         referrerpolicy="strict-origin-when-cross-origin">
@@ -208,8 +226,8 @@
             <img src="assets/img/logor.png" alt="Logo Residencial Balmar"
                 style="height: 70px; width: auto; margin-top: -10px; margin-bottom: 10px;">
 
-            <p class="fs-5 fw-semibold mb-4" style="color: var(--cor-secundaria);">Reserve direto conosco e garanta o
-                melhor preço!</p>
+            <p class="fs-5 fw-semibold mb-4" style="color: var(--cor-secundaria);">Reserve direto conosco
+                sem taxas de intermediação!</p>
 
             <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 gap-md-5 mb-4 fw-medium">
                 <span>
@@ -223,8 +241,8 @@
                     class="text-decoration-none text-body">
                     <img src="assets/img/iconinsta.png" alt="Instagram" width="24" class="me-2 mb-1">@residencialbalmar
                 </a>
-                <a href="https://linktr.ee/ResidencialBalmar" target="_blank" rel="noopener noreferrer"
-                    class="text-decoration-none text-body">
+                <a href="https://www.airbnb.com.br/users/profile/1470695372415732209?previous_page_name=PdpHomeMarketplace"
+                    target="_blank" rel="noopener noreferrer" class="text-decoration-none text-body">
                     <img src="assets/img/airbnb.png" alt="Airbnb" width="24" class="me-2 mb-1">Ver no Airbnb
                 </a>
             </div>
@@ -238,6 +256,9 @@
 
             <div class="direitos text-muted">
                 <p class="mb-0">&copy; 2026 Residencial Balmar - Todos os direitos reservados.</p>
+                <p class="mb-0 small">
+                <a href="privacidade.html" class="link-secondary text-decoration-none">Política de Privacidade</a>
+            </p>
             </div>
         </div>
     </footer>
@@ -249,7 +270,9 @@
     </a>
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
     <script src="js/main.js"></script>
 </body>
 

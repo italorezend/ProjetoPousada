@@ -2,29 +2,26 @@
    1. Variáveis e Reset Básico
    ========================================================================== */
 :root {
-    --cor-primaria: #dbebe4; /* Verde mato intenso e elegante */
-    --cor-secundaria: #2d6a4f; /* Verde médio */
+    --cor-primaria: #dbebe4; /* Verde menta claro (apoio/detalhes) */
+    --cor-secundaria: #2d6a4f; /* Verde escuro principal */
     --cor-texto: #121212;
-    --cor-fundo: #e8eeea; /* Cor de segurança caso a foto demore a carregar */
-    --cor-destaque: #f59e0b; /* Um tom de sol/dourado para os botões chamarem atenção */
+    --cor-fundo: #e8eeea; /* Fundo base do site */
+    --cor-destaque: #f59e0b; /* Dourado para botões e destaques */
 }
 
 html {
-    scroll-behavior: smooth; /* Animação suave ao clicar nos links do menu */
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Open Sans', sans-serif; /* Fonte padrão para textos gerais e parágrafos */
-    color: var(--cor-texto);    
-    background-color: var(--cor-fundo); 
-    background-size: cover;
-    background-attachment: fixed;
-    background-position: center;
+    font-family: 'Open Sans', sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
     margin: 0;
     padding: 0;
 }
 
-/* Tipografia Global para Títulos (Mais limpo, sem precisar repetir no código todo) */
+/* Tipografia Global para Títulos e Navegação */
 h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     font-family: 'Montserrat', sans-serif;
 }
@@ -37,12 +34,13 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     justify-content: space-between;
     align-items: center;
     padding: 0.3rem 5%;
-    
-    /* Fundo verde mato transparente com desfoque (Glassmorphism) */
+
+    /* Fundo verde transparente com desfoque (Glassmorphism) */
     background-color: rgba(0, 119, 71, 0.523);
-    backdrop-filter: blur(8px); 
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
     position: absolute;
     top: 0;
     left: 0;
@@ -66,14 +64,16 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
 
 #cabecalho nav a {
     text-decoration: none;
-    color: #ffffff; 
+    color: #ffffff;
     font-weight: 700;
     transition: color 0.3s;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
 
-#cabecalho nav a:hover {
+#cabecalho nav a:hover,
+#cabecalho nav a:focus-visible {
     color: var(--cor-destaque);
+    outline: none;
 }
 
 /* ==========================================================================
@@ -83,18 +83,18 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.webp');
     background-size: cover;
     background-position: center;
-    height: 70vh;
+    min-height: 70vh;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: white;
-    padding-top: 120px;
+    color: #ffffff;
+    padding: 130px 1rem 2.5rem;
 }
 
 .hero h1 {
     font-weight: 600;
-    font-size: clamp(2rem, 5vw, 3.5rem); /* Tipografia responsiva */
+    font-size: clamp(2rem, 5vw, 3.5rem);
     margin-bottom: 1rem;
 }
 
@@ -103,9 +103,9 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
    ========================================================================== */
 .secao {
     padding: 5rem 5%;
-    background-color: rgba(255, 255, 255, 0.93); /* Fundo branco levemente transparente */
+    background-color: rgba(255, 255, 255, 0.93);
     border-radius: 12px;
-    margin: 2rem 5%; /* Descola as seções das bordas da tela */
+    margin: 2rem 5%;
 }
 
 .secao h2 {
@@ -117,15 +117,15 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
 
 .grid-kits {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid mágico responsivo */
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 2rem;
 }
 
 .card-kit {
-    background-color: white;
+    background-color: #ffffff;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s;
 }
 
@@ -140,17 +140,17 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
 }
 
 .card-kit h3 {
-    font-weight: 700; 
+    font-weight: 700;
     margin-top: 1rem;
     font-size: 1.2rem;
     padding: 0 1rem;
 }
 
 .card-kit p {
-    color: #666;
+    color: #666666;
     margin-bottom: 1.5rem;
     padding: 0 1rem;
-    font-weight: 400; /* Peso normal de leitura puxando a fonte Open Sans */
+    font-weight: 400;
 }
 
 /* ==========================================================================
@@ -167,14 +167,14 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     height: 220px;
     object-fit: cover;
     border-radius: 4px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
 .titulo-sobre {
-    font-weight: 700; 
+    font-weight: 700;
     color: var(--cor-secundaria);
     letter-spacing: 2px;
-    font-size: 2.2rem;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
     margin-bottom: 1.5rem;
     text-transform: uppercase;
 }
@@ -182,7 +182,7 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
 .texto-sobre {
     font-size: 1.05rem;
     line-height: 1.8;
-    color: #444;
+    color: #444444;
     text-align: justify;
 }
 
@@ -205,40 +205,79 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     bottom: 30px;
     right: 30px;
     background-color: #25D366;
-    color: white;
+    color: #ffffff;
     padding: 12px 24px;
     border-radius: 50px;
     text-decoration: none;
     font-weight: bold;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     z-index: 1000;
     transition: background-color 0.3s, transform 0.3s;
 }
 
 .btn-whatsapp-flutuante:hover {
     background-color: #1ebe5d;
-    color: white;
+    color: #ffffff;
     transform: scale(1.05);
 }
 
 /* ==========================================================================
-   8. Responsividade (Dispositivos Móveis) 
+   8. Responsividade e Acessibilidade
    *Deve ficar sempre no final do arquivo*
    ========================================================================== */
 @media (max-width: 768px) {
     #cabecalho {
         flex-direction: column;
-        gap: 1rem;
+        gap: 0.75rem;
+        padding: 0.6rem 4%;
     }
-    
+
     #cabecalho nav ul {
         flex-wrap: wrap;
         justify-content: center;
         gap: 1rem;
     }
 
-    /* Reduz a altura das fotos da seção 'Sobre' no celular */
+    .hero {
+        height: auto !important;
+        min-height: 50vh;
+        padding: 150px 1rem 2.5rem;
+    }
+
+    .secao {
+        padding: 2.5rem 1rem;
+        margin: 1.5rem 3%;
+    }
+
     .galeria-sobre img {
         height: 150px;
+    }
+
+    .texto-sobre {
+        text-align: left;
+    }
+
+    /* Evita zoom/distorção do parallax no Safari iOS */
+    .estrutura-parallax {
+        background-attachment: scroll;
+    }
+
+    .btn-whatsapp-flutuante {
+        bottom: 16px;
+        right: 16px;
+        padding: 10px 16px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card-kit,
+    .btn-whatsapp-flutuante,
+    #cabecalho nav a {
+        transition: none;
     }
 }
