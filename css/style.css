@@ -221,6 +221,11 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
     transform: scale(1.05);
 }
 
+/* Sombra suave acompanhando o contorno arredondado do selo */
+img[src*="logor.png"] {
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.15));
+}
+
 /* ==========================================================================
    8. Responsividade e Acessibilidade
    *Deve ficar sempre no final do arquivo*
