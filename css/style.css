@@ -82,7 +82,7 @@ h1, h2, h3, h4, h5, h6, .titulo-sobre, #cabecalho nav a {
 .hero {
     background-color: #0077b6;
     background-image: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.webp');
-    background: linear-gradient(rgba(0, 119, 182, 0.7), rgba(0, 119, 182, 0.7)), url('../assets/img/hero-bg.webp');
+    background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     min-height: 70vh;
